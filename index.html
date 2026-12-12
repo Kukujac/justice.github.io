@@ -224,6 +224,7 @@
     .tag-transport { background-color: #f3e5f5; color: #9c27b0; }
     .tag-education { background-color: #fff8e1; color: #ff8f00; }
     .tag-energy { background-color: #e1f5fe; color: #0288d1; }
+    .tag-church { background-color: #fdecea; color: #c8202a; }
     
     /* Navigation */
     .nav-link {
@@ -568,6 +569,7 @@
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">SNAP</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">QSWAT</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">AutoCAD</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">GeoPackage</span>
             </div>
           </div>
           <div>
@@ -580,6 +582,11 @@
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">HTML/CSS</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">PHP</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">WebGL</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">React</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">TypeScript</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Ionic &amp; Capacitor</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Google Apps Script</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">REST APIs</span>
             </div>
           </div>
           <div>
@@ -604,6 +611,8 @@
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Data Visualization</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Remote Sensing</span>
               <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Cartographic Design</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Android App Development</span>
+              <span class="skill-badge bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Face Recognition</span>
             </div>
           </div>
         </div>
@@ -624,6 +633,36 @@
   
   <!-- Initial Projects Container (first 6 projects) -->
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="initial-projects">
+    <!-- Church Connect: members app and staff app -->
+    <div class="project-card">
+      <div class="relative">
+        <img src="img/church.png"
+             alt="Church Connect members app"
+             class="project-image">
+        <div class="project-overlay">
+          <a href="#" class="view-btn flex items-center">
+            Case Study <i class="fas fa-arrow-right ml-2 text-sm"></i>
+          </a>
+        </div>
+      </div>
+      <div class="p-6 flex-grow">
+        <div class="flex justify-between items-start mb-3">
+          <h3 class="text-xl font-bold">Church Connect Mobile Apps</h3>
+          <span class="tag-church text-xs px-2.5 py-0.5 rounded-full">Church Management</span>
+        </div>
+        <p class="text-gray-600 mb-4">
+          Built a members app and a staff app for a church network: member home-location capture with town lookup, branch map with satellite imagery and member counts, attendance and usher check-in (including camera face check-in), clocking-device integration, and finance figures and reports for church leadership.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs bg-gray-100 px-2 py-1 rounded">Ionic React</span>
+          <span class="text-xs bg-gray-100 px-2 py-1 rounded">Capacitor Android</span>
+          <span class="text-xs bg-gray-100 px-2 py-1 rounded">Leaflet</span>
+          <span class="text-xs bg-gray-100 px-2 py-1 rounded">GeoPackage</span>
+          <span class="text-xs bg-gray-100 px-2 py-1 rounded">Google Apps Script</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Silapha Web Map Project -->
     <div class="project-card">
       <div class="relative">
@@ -771,6 +810,10 @@
       </div>
     </div>
     
+  </div>
+  
+  <!-- Remaining Projects Container (hidden initially) -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 hidden" id="remaining-projects">
     <!-- Kokrokoo Charities Road Maps -->
     <div class="project-card">
       <div class="relative">
@@ -799,10 +842,7 @@
         </div>
       </div>
     </div>
-  </div>
-  
-  <!-- Remaining Projects Container (hidden initially) -->
-  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 hidden" id="remaining-projects">
+
     <!-- Liberia Digital Addressing System -->
     <div class="project-card">
       <div class="relative">
@@ -1150,6 +1190,7 @@
         <div>
           <h3 class="text-xl font-semibold mb-4">Featured Projects</h3>
           <ul class="space-y-3">
+            <li><a href="#projects" class="text-blue-100 hover:text-white transition">Church Connect Mobile Apps</a></li>
             <li><a href="#" class="text-blue-100 hover:text-white transition">Silapha Enterprise Web Map</a></li>
             <li><a href="#" class="text-blue-100 hover:text-white transition">National Railway Asset System</a></li>
             <li><a href="#" class="text-blue-100 hover:text-white transition">COVID-19 Contact Tracing</a></li>
